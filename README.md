@@ -1,0 +1,25 @@
+# Hi, I'm Yusuf Kepir
+
+**Materials Science & Experimental Mechanics Researcher · Open-Source Scientific Python & Flutter Maintainer**
+
+I build reproducible, transparent, MIT-licensed tools for **experimental mechanics laboratories**, **academic publishing**, and **evidence-based productivity** — turning noisy lab exports and everyday research bottlenecks into verified, publication-ready workflows.
+
+---
+
+## Featured Open-Source Projects
+
+| Project | Domain | Highlights | Status |
+| :--- | :--- | :--- | :---: |
+| **[impactgraph](https://github.com/yusufkepir/impactgraph)** | Low-Velocity Impact (ASTM D7136 / ISO 6603-2) | Savitzky-Golay & zero-phase Butterworth filtering, FFT cutoff diagnostics, Newtonian integration (`< 1e-9 J` residual), GUI + batch CLI | [![CI](https://github.com/yusufkepir/impactgraph/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/impactgraph/actions/workflows/ci.yml) |
+| **[tensilelab](https://github.com/yusufkepir/tensilelab)** | Uniaxial Tensile Analysis (ASTM D3039 / E8 / ISO 527) | Automatic Young's modulus ($R^2$ verified), 0.2% offset yield strength, UTS, toughness, and Mean ± 1 SD envelope plots | [![CI](https://github.com/yusufkepir/tensilelab/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/tensilelab/actions/workflows/ci.yml) |
+| **[bibdoctor](https://github.com/yusufkepir/bibdoctor)** | Academic Publishing & LaTeX | Zero-dependency BibTeX auditor, fuzzy duplicate detector, DOI normalizer, and live CrossRef verification CLI | [![CI](https://github.com/yusufkepir/bibdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/bibdoctor/actions/workflows/ci.yml) |
+| **[seri-v2-app](https://github.com/yusufkepir/seri-v2-app)** | Behavioral Psychology & Flutter | Offline-first study & focus app powered by WOOP If–Then plans, 2-Minute Rule, Zeigarnik thought parking, Box Breathing & Active Recall | [![CI](https://github.com/yusufkepir/seri-v2-app/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/seri-v2-app/actions/workflows/ci.yml) |
+| **[batik-dosya](https://github.com/yusufkepir/batik-dosya)** | WebGL / Three.js / Web Audio DSP | Open-source 3D deep-sea colony builder, 1st-person ROV dive & detective mystery with custom GLSL shaders ([Play Live](https://yusufkepir.github.io/batik-dosya/)) | [![CI](https://github.com/yusufkepir/batik-dosya/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/batik-dosya/actions/workflows/ci.yml) |
+
+---
+
+## Research & Technical Focus
+
+- **Experimental Mechanics & Composites:** Low-velocity drop-weight impact testing, repeated impact damage characterization, uniaxial tensile testing, digital signal processing (Savitzky-Golay, Butterworth, FFT).
+- **Open Science Philosophy:** Zero black-box vendor spreadsheets, strict physical energy-balance checks, reproducible CLI/Python APIs, and beginner-friendly documentation (traditional + AI coding agent guides).
+- **Stack:** Python (`NumPy`, `Matplotlib`, `SciPy`), Flutter / Dart, JavaScript (ES Modules, Three.js, GLSL, Web Audio API), GitHub Actions CI.
