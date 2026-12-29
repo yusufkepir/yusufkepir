@@ -4,6 +4,8 @@
 
 I build reproducible, transparent, MIT-licensed tools for **experimental mechanics laboratories**, **academic publishing**, and **evidence-based productivity** — turning noisy lab exports and everyday research bottlenecks into verified, publication-ready workflows.
 
+> **Try all 13 zero-install browser tools in one hub:** **[https://yusufkepir.github.io/](https://yusufkepir.github.io/)**
+
 ---
 
 ## Featured Open-Source Projects
